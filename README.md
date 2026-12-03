@@ -273,3 +273,143 @@ Counters, case fixers and small rescues for messy text.
 - [Online Text Editor](https://toolpeko.com/online-text-editor/) - A clean notepad in the browser, saved nowhere but here.
 - [Writing Templates](https://toolpeko.com/writing-templates/) - Essay and paragraph structures to start from, not copy.
 - [Slogan Generator](https://toolpeko.com/slogan-generator/) - Slogan and business name ideas from word lists, no AI claims.
+
+
+## Developer Tools
+
+JSON, Base64, hashes and minifiers. The boring stuff, done in one click.
+
+- [JSON Formatter](https://toolpeko.com/json-formatter/) - Paste messy JSON, get it neat and valid.
+- [PHP Beautifier](https://toolpeko.com/php-beautifier/) - Format messy PHP to clean PSR-12, in your browser.
+- [JSON Validator](https://toolpeko.com/json-validator/) - Check JSON and find the exact line that breaks it.
+- [JSON Minifier](https://toolpeko.com/json-minifier/) - Squeeze JSON down to one tight line.
+- [JSON Viewer](https://toolpeko.com/json-viewer/) - Open JSON as a tree you can fold and explore.
+- [JSON to CSV](https://toolpeko.com/json-to-csv/) - JSON rows turned into a CSV a spreadsheet can open.
+- [CSV to JSON](https://toolpeko.com/csv-to-json/) - A CSV file turned into clean JSON objects.
+- [JSON to YAML](https://toolpeko.com/json-to-yaml/) - JSON rewritten as YAML for config files.
+- [YAML to JSON](https://toolpeko.com/yaml-to-json/) - YAML config turned into JSON you can use in code.
+- [XML Formatter](https://toolpeko.com/xml-formatter/) - Indent messy XML so its structure makes sense.
+- [HTML Formatter](https://toolpeko.com/html-formatter/) - Beautify packed HTML into readable, nested lines.
+- [HTML Minifier](https://toolpeko.com/html-minifier/) - Strip the spaces out of HTML to make it lighter.
+- [CSS Minifier](https://toolpeko.com/css-minifier/) - CSS squeezed down for a faster page load.
+- [CSS Beautifier](https://toolpeko.com/css-beautifier/) - One-line CSS spread back out so you can read it.
+- [JS Minifier](https://toolpeko.com/js-minifier/) - JavaScript packed tight for production.
+- [JS Beautifier](https://toolpeko.com/js-beautifier/) - Minified JavaScript opened back up, line by line.
+- [SQL Formatter](https://toolpeko.com/sql-formatter/) - Long SQL queries laid out so they can be read.
+- [Base64 Encode](https://toolpeko.com/base64-encode/) - Turn plain text into Base64, ready to send or store.
+- [Base64 Decode](https://toolpeko.com/base64-decode/) - Turn Base64 back into the text it carries.
+- [URL Encoder Decoder](https://toolpeko.com/url-encoder-decoder/) - Encode links safely or decode percent signs back.
+- [HTML Encoder Decoder](https://toolpeko.com/html-encoder-decoder/) - Swap characters like < and & with their HTML codes.
+- [JWT Decoder](https://toolpeko.com/jwt-decoder/) - Read the header and payload inside a JWT token.
+- [Hash Generator](https://toolpeko.com/hash-generator/) - MD5 and SHA hashes of any text, made in your browser.
+- [Regex Tester](https://toolpeko.com/regex-tester/) - Test a regex on your text and see every match marked.
+- [Timestamp Converter](https://toolpeko.com/timestamp-converter/) - Unix timestamps turned into dates you can read.
+- [Cron Parser](https://toolpeko.com/cron-parser/) - Read a cron schedule in plain words, with next runs.
+- [UUID Generator](https://toolpeko.com/uuid-generator/) - Fresh random UUIDs, one or a whole batch.
+- [Color Picker](https://toolpeko.com/color-picker/) - Pick a color and get its HEX, RGB and HSL codes.
+- [HEX to RGB](https://toolpeko.com/hex-to-rgb/) - A HEX color code turned into RGB values.
+- [RGB to HEX](https://toolpeko.com/rgb-to-hex/) - RGB values turned into a HEX color code.
+- [CSS Gradient Generator](https://toolpeko.com/css-gradient-generator/) - Build linear, radial and conic gradients and copy the CSS in one click.
+- [CSS Box Shadow Generator](https://toolpeko.com/css-box-shadow-generator/) - Stack soft, layered shadows and copy clean CSS or Tailwind code.
+
+## Calculators and Converters
+
+Age, BMI, GST, percentages and units. Answers with the working shown.
+
+- [Age Calculator](https://toolpeko.com/age-calculator/) - Exact age in years, months and days for any form.
+- [Percentage Calculator](https://toolpeko.com/percentage-calculator/) - Marks, discounts and change, worked out properly.
+- [BMI Calculator](https://toolpeko.com/bmi-calculator/) - Body mass index from height and weight, with its range.
+- [EMI and Loan Calculator](https://toolpeko.com/emi-loan-calculator/) - Monthly loan payment, total interest and full cost.
+- [Discount Calculator](https://toolpeko.com/discount-calculator/) - The final price after a discount, and what you saved.
+- [GST Calculator](https://toolpeko.com/gst-calculator/) - Add or remove GST at the rate your invoice uses.
+- [Sales Tax Calculator](https://toolpeko.com/sales-tax-calculator/) - Add tax to a price or pull it back out.
+- [Tip Calculator](https://toolpeko.com/tip-calculator/) - Work out a tip and split a bill between people.
+- [Compound Interest Calculator](https://toolpeko.com/compound-interest-calculator/) - See how savings grow when interest earns interest.
+- [Average Calculator](https://toolpeko.com/average-calculator/) - Mean, median, mode and range of any list of numbers.
+- [GPA Calculator](https://toolpeko.com/gpa-calculator/) - Turn grades and credits into a GPA score.
+- [Margin Calculator](https://toolpeko.com/margin-calculator/) - Profit margin and markup from cost and selling price.
+- [Probability Calculator](https://toolpeko.com/probability-calculator/) - The chance of an event, as a fraction and a percent.
+- [Hours Calculator](https://toolpeko.com/hours-calculator/) - Hours and minutes between two times, added up cleanly.
+- [AdSense Calculator](https://toolpeko.com/adsense-calculator/) - Estimate ad earnings from views, CTR and CPC.
+- [CPC Calculator](https://toolpeko.com/cpc-calculator/) - Cost per click from ad spend and clicks.
+- [CPM Calculator](https://toolpeko.com/cpm-calculator/) - Cost per thousand views from spend and impressions.
+- [PayPal Fee Calculator](https://toolpeko.com/paypal-fee-calculator/) - See the fee on a payment before you send an invoice.
+- [Unit Converter](https://toolpeko.com/unit-converter/) - Length, weight, temperature and more in one box.
+- [Length Converter](https://toolpeko.com/length-converter/) - Meters, feet, inches, miles and kilometers swapped.
+- [Weight Converter](https://toolpeko.com/weight-converter/) - Kilograms, pounds, ounces and grams swapped.
+- [Temperature Converter](https://toolpeko.com/temperature-converter/) - Celsius, Fahrenheit and Kelvin, converted both ways.
+- [Binary to Decimal](https://toolpeko.com/binary-to-decimal/) - A binary number turned into a plain decimal number.
+- [Decimal to Binary](https://toolpeko.com/decimal-to-binary/) - A decimal number written out in binary.
+- [Binary Translator](https://toolpeko.com/binary-translator/) - Your words turned into binary code, and back again.
+- [Binary to Text](https://toolpeko.com/binary-to-text/) - Binary code turned back into readable words.
+- [Hex to Decimal](https://toolpeko.com/hex-to-decimal/) - A hex number turned into a decimal number.
+- [Decimal to Hex](https://toolpeko.com/decimal-to-hex/) - A decimal number written out in hex.
+- [Binary to Hex](https://toolpeko.com/binary-to-hex/) - Binary digits grouped and turned into hex.
+- [Octal to Decimal](https://toolpeko.com/octal-to-decimal/) - An octal number turned into a decimal number.
+- [Decimal to Octal](https://toolpeko.com/decimal-to-octal/) - A decimal number written out in octal.
+- [Octal to Binary](https://toolpeko.com/octal-to-binary/) - An octal number turned into binary digits.
+- [Hex to Binary](https://toolpeko.com/hex-to-binary/) - Every hex digit expanded into its four bits.
+- [Hex to Octal](https://toolpeko.com/hex-to-octal/) - Hex regrouped from fours into threes, exactly.
+- [Octal to Hex](https://toolpeko.com/octal-to-hex/) - Octal regrouped from threes into fours, exactly.
+- [Binary Calculator](https://toolpeko.com/binary-calculator/) - Add, subtract, multiply and divide in binary.
+- [Hex Calculator](https://toolpeko.com/hex-calculator/) - Arithmetic in hex, with the decimal beside it.
+- [Octal Calculator](https://toolpeko.com/octal-calculator/) - Arithmetic in octal, remainders shown.
+- [ASCII to Decimal](https://toolpeko.com/ascii-to-decimal/) - The decimal code under every character.
+- [ASCII to Hex](https://toolpeko.com/ascii-to-hex/) - The hex code of every character, spaced to read.
+- [Text to Hex](https://toolpeko.com/text-to-hex/) - Text as one continuous hex string.
+- [Decimal to ASCII](https://toolpeko.com/decimal-to-ascii/) - Decimal codes turned back into text.
+- [Hex to ASCII](https://toolpeko.com/hex-to-ascii/) - Spaced hex codes turned back into text.
+- [Hex to Text](https://toolpeko.com/hex-to-text/) - One continuous hex string decoded to text.
+- [LTV Calculator](https://toolpeko.com/ltv-calculator/) - Loan to value ratio, equity and lender lines.
+- [Earnings Per Share Calculator](https://toolpeko.com/eps-calculator/) - Basic EPS with preferred dividends handled.
+- [Confidence Interval Calculator](https://toolpeko.com/confidence-interval-calculator/) - Margin of error and the interval around a mean.
+- [Pre and Post Money Valuation Calculator](https://toolpeko.com/pre-post-money-valuation-calculator/) - Post-money and investor ownership, both roads.
+- [Binary to Octal](https://toolpeko.com/binary-to-octal/) - Binary digits turned into an octal number.
+- [ASCII to Text](https://toolpeko.com/ascii-to-text/) - ASCII codes turned back into plain text.
+- [Text to ASCII](https://toolpeko.com/text-to-ascii/) - Every letter of your text as its ASCII code.
+- [Roman Numeral Converter](https://toolpeko.com/roman-numeral-converter/) - Numbers to Roman numerals and back again.
+- [Roman Numerals Date Converter](https://toolpeko.com/roman-numerals-date-converter/) - A date written in Roman numerals, for tattoos and invites.
+- [Mortgage Calculator](https://toolpeko.com/mortgage-calculator/) - Monthly payment, total interest and payoff date with tax, insurance and PMI.
+- [Calorie Calculator](https://toolpeko.com/calorie-calculator/) - Daily calories for your goal, worked out from your BMR and activity level.
+
+## Generators
+
+Strong passwords, QR codes and names for the next big idea.
+
+- [QR Code Generator](https://toolpeko.com/qr-code-generator/) - A QR code for any link, ready to print or share.
+- [Password Generator](https://toolpeko.com/password-generator/) - Long random passwords your browser makes and forgets.
+- [Passphrase Generator](https://toolpeko.com/passphrase-generator/) - Random word passphrases that are easier to remember.
+- [QR Code Scanner](https://toolpeko.com/qr-code-scanner/) - Read a QR code from your camera or from a picture.
+- [WiFi QR Code Generator](https://toolpeko.com/wifi-qr-code-generator/) - A code guests scan to join your WiFi, no password typing.
+- [Barcode Generator](https://toolpeko.com/barcode-generator/) - Code 128, EAN and UPC barcodes from your numbers.
+- [Invoice Generator](https://toolpeko.com/invoice-generator/) - Fill in your items and download a clean invoice PDF.
+- [Strong Password Checker](https://toolpeko.com/strong-password-checker/) - See how strong a password is, checked on your device only.
+- [Fake Name Generator](https://toolpeko.com/fake-name-generator/) - Made-up names and details for tests and mockups.
+- [Business Name Generator](https://toolpeko.com/business-name-generator/) - Twenty name ideas per batch in four naming styles.
+- [FAQ Generator](https://toolpeko.com/faq-generator/) - Buyer questions, answer guides and ready schema.
+- [Acronym Generator](https://toolpeko.com/acronym-generator/) - Meanings built under any word, initials for any phrase.
+- [Fake Address Generator](https://toolpeko.com/fake-address-generator/) - Realistic US test addresses, invented on the spot.
+- [Barcode Scanner](https://toolpeko.com/barcode-scanner/) - Read EAN, UPC and Code 128 from a photo, on-device.
+- [Username Generator](https://toolpeko.com/username-generator/) - Fresh username ideas for games and social accounts.
+- [Random Word Generator](https://toolpeko.com/random-word-generator/) - Random words for games, prompts and passphrases.
+- [Random Number Generator](https://toolpeko.com/random-number-generator/) - Random numbers in your range, with or without repeats.
+- [Random Name Picker](https://toolpeko.com/random-name-picker/) - Draw one name fairly from any list you paste.
+- [Random Team Generator](https://toolpeko.com/random-team-generator/) - Split a list of names into fair random teams.
+- [Dice Roller](https://toolpeko.com/dice-roller/) - Roll one die or many, with totals and history.
+- [Coin Flip](https://toolpeko.com/coin-flip/) - Heads or tails, flipped as many times as you like.
+- [Spin the Wheel](https://toolpeko.com/spin-the-wheel/) - Put names on a wheel and let it pick the winner.
+- [What Is My IP](https://toolpeko.com/what-is-my-ip/) - The public IP address your connection shows the web.
+- [What Is My Browser](https://toolpeko.com/what-is-my-browser/) - Your browser name, version and system, shown plainly.
+- [Screen Resolution Checker](https://toolpeko.com/screen-resolution-checker/) - Your screen size and window size in pixels.
+- [Stopwatch and Timer](https://toolpeko.com/stopwatch-and-timer/) - A simple stopwatch and a countdown timer in one place.
+- [World Clock](https://toolpeko.com/world-clock/) - The time right now in cities around the world.
+- [Date Calculator](https://toolpeko.com/date-calculator/) - Days between two dates, or a date plus or minus days.
+- [Countdown Maker](https://toolpeko.com/countdown-maker/) - A live countdown to your date, on a page you can share.
+
+## About
+
+ToolPeko is built and run by Arbaz Khan, an SEO specialist. The tools run locally in the browser by design: closing the tab clears everything, and there is nothing to install.
+
+- Website: https://toolpeko.com/
+- All tools: https://toolpeko.com/all-tools/
+- Contact: info@toolpeko.com
