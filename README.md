@@ -134,3 +134,142 @@ HEIC, WebP, PNG, JPG and SVG. The format pairs people actually search for.
 - [Resize Image for Social Media](https://toolpeko.com/resize-image-for-social-media/) - Ready sizes for posts, stories, covers and profiles.
 - [Resize Signature](https://toolpeko.com/resize-signature/) - A signature scan sized and lightened for online forms.
 - [Split Image](https://toolpeko.com/split-image/) - Cut one picture into a grid of tiles for social posts.
+
+
+## Video Tools
+
+Trim, compress and convert clips, or pull the audio out of a video.
+
+- [Video to Audio Converter](https://toolpeko.com/video-to-audio-converter/) - Take the sound out of any video as an audio file.
+- [MP4 to MP3](https://toolpeko.com/mp4-to-mp3/) - The classic job. Video in, MP3 out.
+- [Video Converter](https://toolpeko.com/video-converter/) - Move between MP4, WebM and MOV without a fight.
+- [Compress Video](https://toolpeko.com/compress-video/) - A smaller video for WhatsApp, email and uploads.
+- [Trim Video](https://toolpeko.com/trim-video/) - Cut the dead seconds from the start and end.
+- [Video to GIF](https://toolpeko.com/video-to-gif/) - Turn a short clip into a GIF that loops.
+- [Video to MP3](https://toolpeko.com/video-to-mp3/) - Any video file in, a plain MP3 of its sound out.
+- [Merge Video](https://toolpeko.com/merge-video/) - Join clips end to end into one video file.
+- [GIF to MP4](https://toolpeko.com/gif-to-mp4/) - A GIF saved as a small MP4 that plays everywhere.
+- [Mute Video](https://toolpeko.com/mute-video/) - Take the sound out of a clip and keep the picture.
+- [Add Audio to Video](https://toolpeko.com/add-audio-to-video/) - Put a song or a voice track over a silent video.
+- [Crop Video](https://toolpeko.com/crop-video/) - Cut a video to square, vertical or your own frame.
+- [Resize Video](https://toolpeko.com/resize-video/) - Change a clip to 1080p, 720p or a social media size.
+- [Rotate Video](https://toolpeko.com/rotate-video/) - Fix a clip that was filmed the wrong way up.
+- [Flip Video](https://toolpeko.com/flip-video/) - Mirror a video left to right or top to bottom.
+- [Reverse Video](https://toolpeko.com/reverse-video/) - Play a short clip backwards, sound and all.
+- [Video Speed Changer](https://toolpeko.com/video-speed-changer/) - Slow motion or fast forward, at the speed you set.
+- [Loop Video](https://toolpeko.com/loop-video/) - Repeat a short clip as many times as you need.
+- [Change Video Volume](https://toolpeko.com/change-video-volume/) - Make a quiet video louder or a loud one calmer.
+- [Add Text to Video](https://toolpeko.com/add-text-to-video/) - A title or caption written onto the video itself.
+- [Extract Image from Video](https://toolpeko.com/extract-image-from-video/) - Save any single frame of a video as a picture.
+- [Screen Recorder](https://toolpeko.com/screen-recorder/) - Record your screen from the browser, no app to install.
+- [Video to Text](https://toolpeko.com/video-to-text/) - The spoken words of a video written out as text.
+- [Webcam Test](https://toolpeko.com/webcam-test/) - Check your camera picture, real resolution and frames per second before a call.
+- [YouTube Thumbnail Grabber](https://toolpeko.com/youtube-thumbnail-grabber/) - Get every thumbnail size of a YouTube video in full HD quality.
+
+## Audio Tools
+
+Cut MP3s, fix volume, swap formats and record your voice.
+
+- [Audio Converter](https://toolpeko.com/audio-converter/) - MP3, WAV, M4A and OGG, swapped in seconds.
+- [MP3 Cutter](https://toolpeko.com/mp3-cutter/) - Cut a ringtone or a clip out of any song.
+- [WAV to MP3](https://toolpeko.com/wav-to-mp3/) - Heavy WAV files made small enough to share.
+- [M4A to MP3](https://toolpeko.com/m4a-to-mp3/) - Voice memos and iTunes files as plain MP3s.
+- [MP3 to WAV](https://toolpeko.com/mp3-to-wav/) - An MP3 opened back up into a full WAV file.
+- [OGG to MP3](https://toolpeko.com/ogg-to-mp3/) - OGG files, often from games and apps, as MP3s.
+- [FLAC to MP3](https://toolpeko.com/flac-to-mp3/) - Big FLAC songs made small enough for a phone.
+- [MP3 to OGG](https://toolpeko.com/mp3-to-ogg/) - An MP3 saved as OGG for games, apps and the web.
+- [Merge Audio](https://toolpeko.com/merge-audio/) - Join songs or clips end to end into one file.
+- [Split Audio](https://toolpeko.com/split-audio/) - Cut one long recording into separate parts.
+- [Compress MP3](https://toolpeko.com/compress-mp3/) - A smaller MP3 that still sounds like the song.
+- [Increase Volume](https://toolpeko.com/increase-volume/) - Make a quiet recording loud enough to hear clearly.
+- [Normalize Audio](https://toolpeko.com/normalize-audio/) - Bring loud and quiet parts to one even level.
+- [Audio Speed Changer](https://toolpeko.com/audio-speed-changer/) - Speed a lecture up or slow a song down.
+- [Reverse Audio](https://toolpeko.com/reverse-audio/) - Play a sound backwards, start to finish flipped.
+- [Ringtone Maker](https://toolpeko.com/ringtone-maker/) - Cut the best 30 seconds of a song for your phone.
+- [Voice Recorder](https://toolpeko.com/voice-recorder/) - Record your voice with the microphone, right here.
+- [Text to Speech](https://toolpeko.com/text-to-speech/) - Typed words read aloud by your browser voice.
+- [Speech to Text](https://toolpeko.com/speech-to-text/) - Speak and watch your words appear as text.
+- [BPM Finder](https://toolpeko.com/bpm-finder/) - Find the tempo of a song in beats per minute.
+- [Mic Test](https://toolpeko.com/mic-test/) - Test your microphone level, hear a playback and fix a quiet mic before a call.
+
+## SEO Tools
+
+The checks you run before and after publishing a page.
+
+- [Keyword Density Checker](https://toolpeko.com/keyword-density-checker/) - See if a page repeats a phrase a healthy amount.
+- [Meta Tag Generator](https://toolpeko.com/meta-tag-generator/) - Title and description tags, written and copied clean.
+- [Robots.txt Generator](https://toolpeko.com/robots-txt-generator/) - A correct robots file without the guesswork.
+- [Website SEO Score Checker](https://toolpeko.com/website-seo-score-checker/) - A fast on-page check with a clear fix list.
+- [Meta Tags Analyzer](https://toolpeko.com/meta-tags-analyzer/) - Read the title, description and social tags of any page.
+- [Open Graph Generator](https://toolpeko.com/open-graph-generator/) - The tags that decide how a shared link looks on social media.
+- [Open Graph Checker](https://toolpeko.com/open-graph-checker/) - See the social preview tags a page already carries.
+- [Twitter Card Generator](https://toolpeko.com/twitter-card-generator/) - Card tags so a link posted on X shows its picture and title.
+- [Schema Generator](https://toolpeko.com/schema-generator/) - FAQ and Article structured data, built and ready to paste.
+- [Schema Validator](https://toolpeko.com/schema-validator/) - Paste structured data and check it for errors.
+- [Slug Generator](https://toolpeko.com/slug-generator/) - A title turned into a clean, short URL slug.
+- [SERP Snippet Preview](https://toolpeko.com/serp-snippet-preview/) - See how your title and description will look on Google.
+- [Keyword Words Ratio](https://toolpeko.com/keyword-words-ratio/) - How much of a page a keyword really takes up.
+- [Code to Text Ratio](https://toolpeko.com/code-to-text-ratio/) - Paste page HTML and see how much of it is real text.
+- [XML Sitemap Generator](https://toolpeko.com/xml-sitemap-generator/) - A sitemap file for a small site, built from your links.
+- [Sitemap Checker](https://toolpeko.com/sitemap-checker/) - Open a sitemap and check its links and errors.
+- [Robots.txt Checker](https://toolpeko.com/robots-txt-checker/) - Test if a robots file blocks the page you care about.
+- [Canonical Tag Checker](https://toolpeko.com/canonical-tag-checker/) - Check which page a URL names as its canonical version.
+- [Redirect Checker](https://toolpeko.com/redirect-checker/) - Follow a link through every hop to its final page.
+- [Broken Links Checker](https://toolpeko.com/broken-links-checker/) - Scan a page and list the links that lead nowhere.
+- [Google Index Checker](https://toolpeko.com/google-index-checker/) - Build the exact Google site: check for up to 1,000 pages at once.
+- [DNS Records Checker](https://toolpeko.com/dns-records-checker/) - Read any domain DNS records live: A, MX, NS, TXT and more.
+- [Domain Age Checker](https://toolpeko.com/domain-age-checker/) - How old is a domain? Registry dates for up to 20 at once.
+- [Whois Lookup](https://toolpeko.com/whois-lookup/) - Registrar, dates, status and nameservers from the registry.
+- [Server Status Checker](https://toolpeko.com/server-status-checker/) - Is a site up or down? Check up to 25 websites at once.
+- [Backlink Verifier](https://toolpeko.com/backlink-verifier/) - Check a page really links to you, and if it counts.
+- [DNS Propagation Checker](https://toolpeko.com/dns-propagation-checker/) - Watch a DNS change reach resolver networks worldwide.
+- [DNS Report Checker](https://toolpeko.com/dns-report-checker/) - A full health report for a domain DNS setup in one run.
+- [Domain IP Lookup](https://toolpeko.com/domain-ip-lookup/) - Find the IPv4 and IPv6 addresses behind up to 40 domains.
+- [Class C IP Checker](https://toolpeko.com/class-c-ip-checker/) - Which of your domains share a Class C range? Grouped in one scan.
+- [Spider Simulator](https://toolpeko.com/spider-simulator/) - See any page the way a search crawler first reads it.
+- [Website HTML Viewer](https://toolpeko.com/website-html-viewer/) - Read the raw HTML source of any page, on any device.
+- [Page Comparison](https://toolpeko.com/page-comparison/) - Compare two pages signal by signal, plus shared wording.
+- [SEO Friendly URL Checker](https://toolpeko.com/seo-friendly-url-checker/) - Score up to 25 URLs against the slug rules that matter.
+- [Meta Description Generator](https://toolpeko.com/meta-description-generator/) - Five fitted variants per topic, counted to the window.
+- [Similar Page Checker](https://toolpeko.com/similar-page-checker/) - How much wording do two pages share? Scored, with proof.
+- [Reverse Image Search](https://toolpeko.com/reverse-image-search/) - Search one image on Lens, TinEye, Yandex and Bing.
+- [IP Location](https://toolpeko.com/ip-location/) - Country, city, provider and timezone for any IP or domain.
+- [Link Extractor](https://toolpeko.com/link-extractor/) - Pull every link out of a page into one clean list.
+- [UTM Builder](https://toolpeko.com/utm-builder/) - Tag campaign links with UTM parameters and copy a clean tracked URL.
+
+## Text and Writing Tools
+
+Counters, case fixers and small rescues for messy text.
+
+- [Word Counter](https://toolpeko.com/word-counter/) - Words, characters, sentences and reading time, live.
+- [Line Counter](https://toolpeko.com/line-counter/) - Total lines, lines with text and empty lines, live.
+- [Case Converter](https://toolpeko.com/case-converter/) - UPPER, lower, Title and sentence case in one click.
+- [Character Counter](https://toolpeko.com/character-counter/) - Characters with and without spaces, counted as you type.
+- [Sentence Counter](https://toolpeko.com/sentence-counter/) - Count sentences and check how long they run.
+- [Paragraph Counter](https://toolpeko.com/paragraph-counter/) - Count paragraphs, lines and words in one paste.
+- [Letter Counter](https://toolpeko.com/letter-counter/) - Count letters alone, with spaces and lines shown too.
+- [Title Case Converter](https://toolpeko.com/title-case-converter/) - Headlines capitalized the way style guides ask for.
+- [Reading Time Calculator](https://toolpeko.com/reading-time-calculator/) - How many minutes your text takes to read or say aloud.
+- [Words to Pages Calculator](https://toolpeko.com/words-to-pages-calculator/) - Turn a word count into pages at your font and spacing.
+- [Readability Checker](https://toolpeko.com/readability-checker/) - A plain reading score that shows who can follow your text.
+- [Grammar Checker](https://toolpeko.com/grammar-checker/) - A basic grammar pass that catches common mistakes.
+- [Spell Checker](https://toolpeko.com/spell-checker/) - Catch spelling slips before an essay or email goes out.
+- [Text Compare](https://toolpeko.com/text-compare/) - Two texts side by side, every difference marked.
+- [Plagiarism Comparison](https://toolpeko.com/plagiarism-comparison/) - Compare two texts you give it. It does not search the web.
+- [Text Summarizer](https://toolpeko.com/text-summarizer/) - The key sentences of a long text, pulled out in order.
+- [Text Cleaner](https://toolpeko.com/text-cleaner/) - Strip double spaces, blank lines and pasted mess in one click.
+- [Remove Line Breaks](https://toolpeko.com/remove-line-breaks/) - Text copied from a PDF, joined back into clean lines.
+- [Remove Duplicate Lines](https://toolpeko.com/remove-duplicate-lines/) - Repeated lines dropped, each line left once.
+- [Sort Lines](https://toolpeko.com/sort-lines/) - Lines sorted A to Z, by length, or in reverse.
+- [Reverse Text Generator](https://toolpeko.com/reverse-text-generator/) - Your text written backwards, letters or whole words.
+- [Upside Down Text Generator](https://toolpeko.com/upside-down-text-generator/) - Flip text upside down for posts and nicknames.
+- [Small Text Generator](https://toolpeko.com/small-text-generator/) - Tiny letters for bios, names and captions.
+- [Fancy Text Generator](https://toolpeko.com/fancy-text-generator/) - Bold, cursive and styled letters for profiles and games.
+- [Invisible Character](https://toolpeko.com/invisible-character/) - Copy a blank character for empty names and posts.
+- [Text Repeater](https://toolpeko.com/text-repeater/) - Repeat a word or line as many times as you ask.
+- [Lorem Ipsum Generator](https://toolpeko.com/lorem-ipsum-generator/) - Dummy paragraphs for designs and layout drafts.
+- [Citation Generator](https://toolpeko.com/citation-generator/) - APA and MLA references formatted the right way.
+- [Text to Handwriting](https://toolpeko.com/text-to-handwriting/) - Typed lines turned into a handwritten page picture.
+- [Online Text Editor](https://toolpeko.com/online-text-editor/) - A clean notepad in the browser, saved nowhere but here.
+- [Writing Templates](https://toolpeko.com/writing-templates/) - Essay and paragraph structures to start from, not copy.
+- [Slogan Generator](https://toolpeko.com/slogan-generator/) - Slogan and business name ideas from word lists, no AI claims.
